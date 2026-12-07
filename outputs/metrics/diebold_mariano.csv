@@ -1,0 +1,10 @@
+model,reference,DM_stat,p_value,better_than_reference
+mean,seasonal_naive_weekly,0.05892880586765132,0.953043950066156,False
+naive,seasonal_naive_weekly,3.3872305492753676,0.0007900544988350688,False
+seasonal_naive_daily,seasonal_naive_weekly,0.630752047171789,0.5286327263708614,False
+drift,seasonal_naive_weekly,3.4007867039194037,0.0007531477120554797,False
+sarima,seasonal_naive_weekly,-1.7975339422785837,0.07315132306883498,False
+sarimax_conditional,seasonal_naive_weekly,-4.108851188534734,5.0040964193920345e-05,True
+sarimax_lag24,seasonal_naive_weekly,-1.7553982283827267,0.08010519296969365,False
+feature_model,seasonal_naive_weekly,-2.2952926983327075,0.022333875971058292,True
+feature_model_conditional,seasonal_naive_weekly,-4.111912754439282,4.941342662689863e-05,True
