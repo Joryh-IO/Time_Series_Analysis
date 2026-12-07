@@ -37,12 +37,6 @@ Useful flags (see `python scripts/run_pipeline.py --help`):
 hourly window, parallelised with joblib. Expect roughly 15-45 minutes on a laptop or a
 free Colab runtime; Chronos-Bolt-small runs in seconds on CPU.
 
-## Google Colab
-
-Open `notebooks/household_power_forecasting_colab.ipynb`. The first cell installs the
-package (clone your GitHub repo, or upload the repo zip) and the notebook then runs each
-stage with explanations and displays every figure and table used in the report.
-
 ## Forecasting problem
 
 | Item | Definition |
